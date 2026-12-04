@@ -35,7 +35,7 @@ export default function Softwares() {
     <>
       <PageHero eyebrow="Softwares" title={<>Built for how you <em>actually sell.</em></>} text="Jewellery solutions and ready-made software for other industries." />
 
-      <section className="section" style={{ paddingTop: 20 }}>
+      <section className="section" style={{ paddingBlock: 20 }}>
         <div className="container">
           <div className="center"><Filters items={SOFTWARE_FILTERS} value={filter} onChange={setFilter} id="soft" /></div>
           <motion.div layout className="grid grid--2 soft-grid">
@@ -57,7 +57,7 @@ export default function Softwares() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      {/* <section className="section section--tint">
         <div className="container">
           <SectionHeading eyebrow="Pricing" title={<>Pick your industry, <em>pick your tier</em></>} text="One-time pricing plus applicable tax." />
           <div className="center"><Filters items={Object.keys(PRICING)} value={tab} onChange={setTab} id="price" /></div>
@@ -76,7 +76,7 @@ export default function Softwares() {
           </AnimatePresence>
           <Reveal className="plans__note"><Users size={16} /> 300+ happy clients on this plan. Perks listed are indicative.</Reveal>
         </div>
-      </section>
+      </section> */}
       <CTA />
     </>
   );
